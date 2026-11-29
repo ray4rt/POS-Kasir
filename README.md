@@ -73,5 +73,4 @@ Karena aplikasi ini di-build untuk keperluan pengembangan (tanpa keystore resmi)
 *   **Admin:** PIN `1234`
 *   **Kasir:** PIN `4321`
 
----
-*Dikembangkan oleh **Rayden** • Versi 1.0.0*
+
